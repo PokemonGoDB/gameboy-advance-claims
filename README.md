@@ -13,7 +13,7 @@ there within ten minutes.
 <!-- board:start -->
 _Nobody has claimed a game yet._
 
-Of the 495 Japanese-only games on the list: 425 have no English patch, 18 only an unfinished one, 42 a complete English patch, and 10 are already in English.
+Of the 495 Japanese-only games on the list: 363 have no English patch, 12 only an unfinished one, 110 a complete English patch, and 10 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
