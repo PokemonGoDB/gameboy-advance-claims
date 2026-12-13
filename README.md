@@ -11,7 +11,12 @@ there within ten minutes.
 ## In progress
 
 <!-- board:start -->
-_Nobody has claimed a game yet._
+| Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Black Black - Bura Bura** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
+| **From TV Animation One Piece - Nanatsu-jima no Daihihou** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
+
+2 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 495 Japanese-only games on the list: 363 have no English patch, 12 only an unfinished one, 110 a complete English patch, and 10 are already in English.
 <!-- board:end -->
