@@ -1,4 +1,25 @@
 {
   "version": 1,
-  "claims": []
+  "claims": [
+    {
+      "game": "Black Black - Bura Bura",
+      "system": "Game Boy Advance",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-13",
+      "updated": "2026-12-13",
+      "note": ""
+    },
+    {
+      "game": "From TV Animation One Piece - Nanatsu-jima no Daihihou",
+      "system": "Game Boy Advance",
+      "who": "PokemonGoDB",
+      "language": "English",
+      "status": "working",
+      "since": "2026-12-13",
+      "updated": "2026-12-13",
+      "note": ""
+    }
+  ]
 }
