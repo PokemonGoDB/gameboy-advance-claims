@@ -18,7 +18,7 @@ there within ten minutes.
 
 2 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 495 Japanese-only games on the list: 363 have no English patch, 12 only an unfinished one, 110 a complete English patch, and 10 are already in English.
+Of the 499 Japanese-only games on the list: 366 have no English patch, 13 only an unfinished one, 110 a complete English patch, and 10 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
@@ -26,8 +26,8 @@ The table is redrawn about a minute after every change to [`claims.json`](claims
 
 ## The games
 
-[`titles.json`](titles.json) lists every Japanese retail Game Boy Advance game that was never released
-in English anywhere (495 titles), one line per game, with what is known about English patches:
+[`titles.json`](titles.json) tracks Japanese retail Game Boy Advance games and editions with
+content missing from overseas releases. It records known English patches for each game.
 
 | `english` | Meaning |
 | --- | --- |
@@ -40,6 +40,10 @@ A game is named by its [No-Intro](https://no-intro.org/) name without the bracke
 "Fire Emblem - Fuuin no Tsurugi (Japan)" is `Fire Emblem - Fuuin no Tsurugi`. Games that came out in
 English under another name are not on the list. If you find a game that should not be here, or a patch
 the list does not know about, fix the line (or open an issue).
+
+For catalog updates use the [shared No-Intro comparison](https://github.com/PokemonGoDB/gameboy-claims/blob/main/tools/README.md#checking-current-catalogs)
+with `--system gba` and this repository’s `titles.json`. Check the content of regional matches before excluding them.
+Medarot G and Medabots AX have different stories. Duel Masters 3 and Shadow of the Code are separate games.
 
 ## Using it
 
