@@ -15,8 +15,9 @@ there within ten minutes.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Black Black - Bura Bura** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **From TV Animation One Piece - Nanatsu-jima no Daihihou** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
+| **Sakura Momoko no UkiUki Carnival** | Game Boy Advance | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 
-2 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+3 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 499 Japanese-only games on the list: 366 have no English patch, 13 only an unfinished one, 110 a complete English patch, and 10 are already in English.
 <!-- board:end -->
