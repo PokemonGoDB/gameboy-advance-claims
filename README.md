@@ -15,9 +15,10 @@ there within ten minutes.
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Black Black - Bura Bura** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **From TV Animation One Piece - Nanatsu-jima no Daihihou** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
+| **Magical Vacation** | Game Boy Advance | [mariovirgili](https://github.com/mariovirgili) | English | working | 2026-12-21 | 2026-12-21 | [Magicalpatcher v1.0](https://www.romhacking.net/translations/2662/) | Full retranslation from scratch (2016 patch leaves untranslated text, ending and soft-locks) |
 | **Sakura Momoko no UkiUki Carnival** | Game Boy Advance | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 
-3 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+4 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 499 Japanese-only games on the list: 366 have no English patch, 13 only an unfinished one, 110 a complete English patch, and 10 are already in English.
 <!-- board:end -->
