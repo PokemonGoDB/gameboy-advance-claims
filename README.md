@@ -13,12 +13,11 @@ there within ten minutes.
 <!-- board:start -->
 | Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Black Black - Bura Bura** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-13 | 2026-12-13 | none |  |
 | **Sakura Momoko no UkiUki Carnival** | Game Boy Advance | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-21 | 2026-12-21 | none |  |
 
-2 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+1 game in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 499 Japanese-only games on the list: 365 have no English patch, 13 only an unfinished one, 111 a complete English patch, and 10 are already in English.
+Of the 499 Japanese-only games on the list: 364 have no English patch, 13 only an unfinished one, 112 a complete English patch, and 10 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
