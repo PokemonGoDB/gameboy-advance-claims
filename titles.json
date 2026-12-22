@@ -136,7 +136,7 @@
 {"game": "Fire Emblem - Fuuin no Tsurugi", "system": "gba", "crc": ["D38763E1"], "english": "patch", "patches": [{"by": "Gringe & Dark Twilkitri Net Translation Division", "version": "1.2.1", "status": "complete", "url": "https://retrogametalk.com/repo/gba-roms/fire-emblem-fuuin-no-tsurugi/"}]},
 {"game": "Formation Soccer 2002", "system": "gba", "crc": ["47F663A0"], "english": "none", "patches": []},
 {"game": "From TV Animation One Piece - Mezase! King of Berry", "system": "gba", "crc": ["E6F5BDD5"], "english": "none", "patches": []},
-{"game": "From TV Animation One Piece - Nanatsu-jima no Daihihou", "system": "gba", "crc": ["FD4CE9C8"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/one-piece-nanatsu-jima-v1.0"}]},
+{"game": "From TV Animation One Piece - Nanatsu-jima no Daihihou", "system": "gba", "crc": ["FD4CE9C8"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0.1", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/one-piece-nanatsu-jima-v1.0.1"}]},
 {"game": "Fruits Mura no Doubutsu-tachi", "system": "gba", "crc": ["195D7EA7", "AA14B198", "EBF89B0D"], "english": "none", "patches": []},
 {"game": "Fushigi no Kuni no Alice", "system": "gba", "crc": ["2CDA40E1"], "english": "none", "patches": []},
 {"game": "Fushigi no Kuni no Angelique", "system": "gba", "crc": ["803FC474"], "english": "none", "patches": []},
