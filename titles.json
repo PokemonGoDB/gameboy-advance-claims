@@ -31,7 +31,7 @@
 {"game": "bit Generations - Dotstream", "system": "gba", "crc": ["F0760400"], "english": "native", "patches": []},
 {"game": "bit Generations - Orbital", "system": "gba", "crc": ["D5D43B4B"], "english": "native", "patches": []},
 {"game": "bit Generations - Soundvoyager", "system": "gba", "crc": ["B32E0839"], "english": "native", "patches": []},
-{"game": "Black Black - Bura Bura", "system": "gba", "crc": ["05A4303E"], "english": "none", "patches": []},
+{"game": "Black Black - Bura Bura", "system": "gba", "crc": ["05A4303E"], "english": "patch", "patches": [{"by": "PokemonGoDB", "version": "1.0", "status": "complete", "url": "https://github.com/PokemonGoDB/gameboy-advance-english-patches/releases/tag/black-black-v1.0"}]},
 {"game": "Black Matrix Zero", "system": "gba", "crc": ["2B2AFA2E"], "english": "partial", "patches": [{"by": "The Pr0fessor", "version": "2.0", "status": "partial", "url": "https://retrogametalk.com/repo/gba-roms/black-matrix-zero-menus-english-patched/"}, {"by": "Chris Judah", "version": "1.0", "status": "partial", "url": ""}], "note": "Menus only; the main story dialogue is still untranslated.", "note_ja": "メニュー部分のみの翻訳で、本編のストーリーテキストは未翻訳です。"},
 {"game": "Bleach Advance - Kurenai ni Somaru Soul Society", "system": "gba", "crc": ["9DE5CD08"], "english": "patch", "patches": [{"by": "Cado", "version": "", "status": "complete", "url": "https://retrogametalk.com/repo/gba-roms/bleach-advance-kurenai-ni-somaru-soul-society-jpn/"}], "note": "Existing patch is an AI/machine translation; a human-edited translation is still welcome.", "note_ja": "既存のパッチはAI・機械翻訳のため、人手による翻訳や推敲の余地があります。"},
 {"game": "Boboboubo Boubobo - 9 Kyoku Senshi Gag Yuugou", "system": "gba", "crc": ["0BD9700B"], "english": "none", "patches": []},
