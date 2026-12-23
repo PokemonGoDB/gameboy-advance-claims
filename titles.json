@@ -485,7 +485,7 @@
 {"game": "Wanwan Meitantei", "system": "gba", "crc": ["5F41C9FE"], "english": "none", "patches": []},
 {"game": "Whistle! - Dai-37-kai Tokyo-to Chuugakkou Sougou Taiiku Soccer Taikai", "system": "gba", "crc": ["667A0D06"], "english": "none", "patches": []},
 {"game": "Winning Post for Game Boy Advance", "system": "gba", "crc": ["5ADA60F6", "9FB4AF0A", "F6180AF5"], "english": "none", "patches": []},
-{"game": "Wizardry Summoner", "system": "gba", "crc": ["71695A71", "B3C77A61"], "english": "none", "patches": []},
+{"game": "Wizardry Summoner", "system": "gba", "crc": ["71695A71", "B3C77A61"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.c", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/WizardrySummonerGBA_0.9.c"}]},
 {"game": "World Advance Soccer - Shouri e no Michi", "system": "gba", "crc": ["AFE01C1F"], "english": "none", "patches": []},
 {"game": "Youkaidou", "system": "gba", "crc": ["2A4A92B4"], "english": "none", "patches": []},
 {"game": "Yu-Gi-Oh! Duel Monsters 6 Expert 2", "system": "gba", "crc": ["A7054D60"], "english": "none", "patches": []},
