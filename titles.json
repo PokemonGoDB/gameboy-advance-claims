@@ -8,7 +8,7 @@
 {"game": "Aleck Bordon Adventure - Tower & Shaft Advance", "system": "gba", "crc": ["E068728F"], "english": "none", "patches": []},
 {"game": "Angel Collection - Mezase! Gakuen no Fashion Leader", "system": "gba", "crc": ["DA6555D8"], "english": "none", "patches": []},
 {"game": "Angel Collection 2 - Pichimo ni Narou", "system": "gba", "crc": ["7B46D462"], "english": "none", "patches": []},
-{"game": "Angelique", "system": "gba", "crc": ["C9D41F35"], "english": "none", "patches": []},
+{"game": "Angelique", "system": "gba", "crc": ["C9D41F35"], "english": "patch", "patches": [{"by": "mariovirgili", "version": "0.9.c", "status": "complete", "url": "https://github.com/mariovirgili/Gameboy-AI_Translation/releases/tag/AngeliqueGBA_0.9.c"}]},
 {"game": "Animal Mania - Dokidoki Aishou Check", "system": "gba", "crc": ["89E6CD89"], "english": "none", "patches": []},
 {"game": "Animal Yokochou - Doki Doki Kyuushutsu Daisakusen! no Maki", "system": "gba", "crc": ["D53C9438"], "english": "patch", "patches": [{"by": "elegantwarlockobelisk", "version": "", "status": "complete", "url": "https://retrogametalk.com/repo/gba-roms/animal-yokochou-doki-doki-kyuushutsu-daisakusen-no-maki-english-patched-gba/"}], "note": "Existing patch is an AI/machine translation; a human-edited translation is still welcome.", "note_ja": "既存のパッチはAI・機械翻訳のため、人手による翻訳や推敲の余地があります。"},
 {"game": "Animal Yokochou - Doki Doki Shinkyuu Shiken! no Maki", "system": "gba", "crc": ["41B39214"], "english": "none", "patches": []},

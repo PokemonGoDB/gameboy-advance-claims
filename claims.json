@@ -2,16 +2,6 @@
   "version": 1,
   "claims": [
     {
-      "game": "Angelique",
-      "system": "Game Boy Advance",
-      "who": "mariovirgili",
-      "language": "English",
-      "status": "working",
-      "since": "2026-12-23",
-      "updated": "2026-12-23",
-      "note": ""
-    },
-    {
       "game": "Medarot G - Kabuto",
       "system": "Game Boy Advance",
       "who": "PokemonGoDB",
