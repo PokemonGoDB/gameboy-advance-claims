@@ -16,11 +16,10 @@ there within ten minutes.
 | **Medarot G - Kabuto** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Medarot G - Kuwagata** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | none |  |
 | **Sakura Momoko no UkiUki Carnival** | Game Boy Advance | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-21 | 2026-12-21 | none |  |
-| **Shin Megami Tensei - Devil Children - Koori no Sho** | Game Boy Advance | [PokemonGoDB](https://github.com/PokemonGoDB) | English | working | 2026-12-23 | 2026-12-23 | [cj_iwakura (unfinished)](https://retrogametalk.com/repo/gba-roms/shin-megami-tensei-devil-children-2-koori-no-sho-japan/) |  |
 
-4 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+3 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
-Of the 499 Japanese-only games on the list: 361 have no English patch, 13 only an unfinished one, 115 a complete English patch, and 10 are already in English.
+Of the 499 Japanese-only games on the list: 361 have no English patch, 12 only an unfinished one, 116 a complete English patch, and 10 are already in English.
 <!-- board:end -->
 
 The table is redrawn about a minute after every change to [`claims.json`](claims.json) or
