@@ -14,8 +14,9 @@ there within ten minutes.
 | Game | System | Who | Language | Status | Since | Last update | English patches already out | Note |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | **Sakura Momoko no UkiUki Carnival** | Game Boy Advance | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-21 | 2026-12-21 | none |  |
+| **Sennen Kazoku** | Game Boy Advance | [GrouchoGlasses42](https://github.com/GrouchoGlasses42) | English | working | 2026-12-26 | 2026-12-26 | none |  |
 
-1 game in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
+2 games in progress. ⚠️ = no update for more than 30 days: ask before assuming it is still being worked on.
 
 Of the 499 Japanese-only games on the list: 359 have no English patch, 12 only an unfinished one, 118 a complete English patch, and 10 are already in English.
 <!-- board:end -->
